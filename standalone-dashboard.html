@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNÄXX Admin Console - HTML Structure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="html-styles/base.css" />
+  <link rel="stylesheet" href="html-styles/layout.css" />
+  <link rel="stylesheet" href="html-styles/sidebar.css" />
+  <link rel="stylesheet" href="html-styles/header.css" />
+  <link rel="stylesheet" href="html-styles/stat-card.css" />
+  <link rel="stylesheet" href="html-styles/content.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- ========== SIDE PANEL ========== -->
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">SNÄXX</div>
+        <div class="sidebar__tagline">ADMIN CONSOLE</div>
+      </div>
+      <nav class="sidebar__nav">
+        <ul class="sidebar__nav-list">
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__nav-link sidebar__nav-link--active">
+              <span class="sidebar__nav-icon">▦</span>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">👥</span>
+              <span>Users</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item sidebar__nav-item--open">
+            <button type="button" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">🎬</span>
+              <span>Film Management</span>
+              <span class="sidebar__nav-chevron">▼</span>
+            </button>
+            <ul class="sidebar__subnav">
+              <li><a href="#" class="sidebar__subnav-link">Series</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Genres</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Tags</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Types</a></li>
+            </ul>
+          </li>
+          <li class="sidebar__nav-item">
+            <button type="button" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">📦</span>
+              <span>Package</span>
+              <span class="sidebar__nav-chevron">▼</span>
+            </button>
+            <ul class="sidebar__subnav">
+              <li><a href="#" class="sidebar__subnav-link">VIP Plans</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Order History</a></li>
+            </ul>
+          </li>
+          <li class="sidebar__nav-item">
+            <button type="button" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">⚙</span>
+              <span>General</span>
+              <span class="sidebar__nav-chevron">▼</span>
+            </button>
+            <ul class="sidebar__subnav">
+              <li><a href="#" class="sidebar__subnav-link">Payment</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Languages</a></li>
+              <li><a href="#" class="sidebar__subnav-link">Reward</a></li>
+            </ul>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">▤</span>
+              <span>Ads Setting</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__nav-link">
+              <span class="sidebar__nav-icon">📄</span>
+              <span>Pages</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="sidebar__user">
+        <div class="sidebar__user-avatar">A</div>
+        <div class="sidebar__user-info">
+          <div class="sidebar__user-name">Admin</div>
+          <div class="sidebar__user-email">admin@snaxx.com</div>
+        </div>
+        <div class="sidebar__user-badge">3</div>
+      </div>
+    </aside>
+
+    <!-- ========== MAIN AREA ========== -->
+    <div class="app-layout__main">
+      <!-- ========== HEADER ========== -->
+      <header class="header">
+        <div class="header__left">
+          <h1 class="header__title">Business Intelligence</h1>
+          <p class="header__subtitle">Real-time overview of your platform.</p>
+        </div>
+        <div class="header__right">
+          <span class="header__live">
+            <span class="header__live-dot"></span>
+            Live
+          </span>
+          <button type="button" class="header__icon-btn" aria-label="Refresh">↻</button>
+          <button type="button" class="header__icon-btn" aria-label="Notifications">🔔</button>
+          <div class="header__avatar">A</div>
+        </div>
+      </header>
+
+      <!-- ========== PAGE CONTENT ========== -->
+      <main class="app-layout__content">
+        <div class="stat-cards">
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span class="stat-card__label">TOTAL EARNINGS</span>
+              <span class="stat-card__icon-wrap">€</span>
+            </div>
+            <div class="stat-card__value">€42,850</div>
+            <div class="stat-card__footer stat-card__footer--success">▲ +12.4% this month</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span class="stat-card__label">ACTIVE VIP USERS</span>
+              <span class="stat-card__icon-wrap">👥</span>
+            </div>
+            <div class="stat-card__value">8,420</div>
+            <div class="stat-card__footer stat-card__footer--success">▲ +340 this week</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span class="stat-card__label">TOTAL WATCH TIME</span>
+              <span class="stat-card__icon-wrap">🕐</span>
+            </div>
+            <div class="stat-card__value">1.2M Mins</div>
+            <div class="stat-card__footer stat-card__footer--success">▲ +18% engagement</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__header">
+              <span class="stat-card__label">OPEN TICKETS</span>
+              <span class="stat-card__icon-wrap">🎫</span>
+            </div>
+            <div class="stat-card__value">12</div>
+            <div class="stat-card__footer stat-card__footer--danger">▼ 3 urgent</div>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="revenue-trend">
+            <div class="revenue-trend__header">
+              <div class="revenue-trend__title-wrap">
+                <h3 class="revenue-trend__title">Revenue Trend</h3>
+                <p class="revenue-trend__subtitle">Order history - this week</p>
+              </div>
+              <span class="revenue-trend__period">7 Days</span>
+            </div>
+            <div class="revenue-trend__chart-placeholder">Chart area (use React + Recharts for graph)</div>
+          </div>
+          <div class="top-series">
+            <div class="top-series__header">
+              <h3 class="top-series__title">Top Series</h3>
+              <p class="top-series__subtitle">Most watched this week</p>
+            </div>
+            <ul class="top-series__list">
+              <li class="top-series-item">
+                <span class="top-series-item__rank top-series-item__rank--1">1</span>
+                <div class="top-series-item__info">
+                  <div class="top-series-item__name">Dil Ka Rishta</div>
+                  <div class="top-series-item__genre">Drama</div>
+                </div>
+                <span class="top-series-item__views">◎ 2.4M</span>
+              </li>
+              <li class="top-series-item">
+                <span class="top-series-item__rank top-series-item__rank--2">2</span>
+                <div class="top-series-item__info">
+                  <div class="top-series-item__name">Raaz-e-Mohabbat</div>
+                  <div class="top-series-item__genre">Romance</div>
+                </div>
+                <span class="top-series-item__views">◎ 1.8M</span>
+              </li>
+              <li class="top-series-item">
+                <span class="top-series-item__rank top-series-item__rank--3">3</span>
+                <div class="top-series-item__info">
+                  <div class="top-series-item__name">Zindagi Gulzar Hai</div>
+                  <div class="top-series-item__genre">Classic</div>
+                </div>
+                <span class="top-series-item__views">◎ 1.2M</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
